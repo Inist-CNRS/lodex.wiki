@@ -1,9 +1,11 @@
 
 # with EzMaster
-, you can upload one or more files to create your own public layout.
-The only requirement is to provide an `index.html` file containing an element with id `root`.
+you can upload one or more files to create your own public layout.
+The only requirement is to provide an `index.html` file containing `<div id="root"></div>` (as is).
 
-It is your responsability to include links to the administration and authentication pages:
+> **Note**: `index.html` must contain `</head>` and `</body>`. 
+
+It is your responsibility to include links to the administration and authentication pages:
 
 - administration: href must target `/admin`
 - authentication: href must target `#/login`
