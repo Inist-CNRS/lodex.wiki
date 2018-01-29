@@ -5,6 +5,8 @@ On EzMaster, you can edit the instance configuration:
 - `username`: Required - username for admin access
 - `password`: Required - password for admin access
 
+- `userAuth: { username, password }`: Optional - add username and password to restrict user access, omit to deactivate.
+
 - `naan`: Optional - used to autogenerate URIs (see [node-inist-ark](https://github.com/Inist-CNRS/node-inist-ark))
 - `subpublisher`: Optional - used to autogenerate URIs (see [node-inist-ark](https://github.com/Inist-CNRS/node-inist-ark))
 
