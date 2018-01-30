@@ -58,7 +58,7 @@ const components = {
 ```js
 `src/app/formats/uri/index.js`
 import Component from './Component';
-import AdminComponent from './AdminComponent';
+import AdminComponent, { defaultArgs } from './AdminComponent';
 import EditionComponent from './EditionComponent';
 import DefaultFormat from '../DefaultFormat';
 
@@ -66,6 +66,7 @@ export default {
     Component,
     AdminComponent,
     EditionComponent: DefaultFormat.EditionComponent,
+    defaultArgs,
 };
 ```
 
