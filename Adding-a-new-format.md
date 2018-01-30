@@ -28,7 +28,7 @@ You then add an index in your directory to expose them:
 `src/app/formats/uri/index.js`
 import Component from './Component';
 import ListComponent from './ListComponent';
-import AdminComponent from './AdminComponent';
+import AdminComponent, { defaultArgs } from './AdminComponent';
 import EditionComponent from './EditionComponent';
 
 export default {
@@ -36,6 +36,7 @@ export default {
     ListComponent, // optional
     AdminComponent,
     EditionComponent,
+    defaultArgs,
 };
 ```
 
