@@ -20,7 +20,7 @@ Those components can be any react component. They will all receive the following
 The AdminComponent create the component that will set the format args. The args are stored in `field.format.args`.
 These args will also be automatically injected as props in the view components.
 The Admin component file must also export the defaultArgs variable with the default value for the format args.
-This will ensure that all other component will always receive the values that they need.
+This will ensure that view components will always receive the values that they need.
 
 You then add an index in your directory to expose them:
 
