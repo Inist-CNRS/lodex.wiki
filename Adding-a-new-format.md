@@ -81,3 +81,10 @@ Additionally, for those formats that won't always need data, if you return a nul
 
 ## exportableToPng
 This simple hoc will add a `save as png` at the bottom of the format, this button will then export the format html as a png image. Useful for those chart.
+
+### Sub-format 
+If your format is going to be used as a subformat, remember to retrieve the parameters via the object :
+
+```js
+field.format
+```
