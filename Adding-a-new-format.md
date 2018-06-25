@@ -71,7 +71,8 @@ export default {
 ```
 
 > **Sub-format** If your format is going to be used as a subformat, remember to retrieve the parameters via the object:
-> ```js field.format ``` \n
+> ```js field.format ```
+>
 > example : ``` field.format.args.paragraphWidth ```
 
 To help the creation of format there exists the following higher order component:
