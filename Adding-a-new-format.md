@@ -70,10 +70,10 @@ export default {
 };
 ```
 
-> **Sub-format** If your format is going to be used as a subformat, remember to retrieve the parameters via the object:
-> ```js field.format ```
+> **Subformat** If your format will be used as a subformat, subformat parameters are stored in the object  ```js field.format ``` that is imported from the props
 >
 > example : ``` field.format.args.paragraphWidth ```
+
 
 To help the creation of format there exists the following higher order component:
 
