@@ -26,6 +26,15 @@ To access the mongo shell, run:
 ```sh
 make mongo-shell
 ```
+### New package installation
+
+To prevent polluting `package-lock.json`, every developer should use the npm in the docker image.
+
+There is a simple way to do that, instead of `npm install package`, use:
+
+```sh
+make npm 'install package'
+```
 
 ### Database reset
 
