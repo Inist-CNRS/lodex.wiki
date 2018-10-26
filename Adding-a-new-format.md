@@ -9,6 +9,7 @@ A format is made of three mandatory components and one optional :
 1. an optional list view component for the front, will be used instead of the view component for the list if set
 1. an edition component for the admin
 1. an edition component for the front (editing a resource value once published).
+1. An optional icon (used in the graphs menu)
 
 Those components can be any react component. They will all receive the following props:
 
@@ -30,6 +31,7 @@ import Component from './Component';
 import ListComponent from './ListComponent';
 import AdminComponent, { defaultArgs } from './AdminComponent';
 import EditionComponent from './EditionComponent';
+import Icon from './IconComponent';
 
 export default {
     Component,
@@ -37,6 +39,7 @@ export default {
     AdminComponent,
     EditionComponent,
     defaultArgs,
+    Icon,
 };
 ```
 
