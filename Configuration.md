@@ -7,6 +7,106 @@ On EzMaster, you can edit the instance configuration:
 
 - `userAuth: { username, password }`: Optional - add username and password to restrict user access, omit to deactivate.
 
+- `front.menu`: The list of item displayed in the site menu. The order of the item in the array is the order of item in the menu.
+Each item contains:
+    - label: An object to specify the menu label in each language eg: { "fr": "Accueil", "en": "Home" }
+    - icon: The icon used in the menu, can be either a [fontAwesome](https://fontawesome.com/icons?d=gallery) icon name. Careful the name must be in camel case, so `fa-home` become `faHome`. Or a custom svg file added in the theme. Note that an icon loaded from a file will not change color on hover and active.
+    - position: Either `top` or `bottom`, tell where to display the menu item on the menu.
+    - role: The role of the menu, cab be either:
+        - `home`: allow to navigate to the home of the site
+        - `resources`: Allow to navigate to the list of resources (`/graph`)
+        - `graphs`: Open the list of graph sub menu
+        - `search`: Open the search panel
+        - `admin`: Navigate to the admin. (This will only appear when logged as an admin)
+        - `sign-in`: Link to login to the site. (This will only appear if not logged)
+        - `sign-out`: Link to logout from the site. (This will only appear if logged)
+        - `custom`: Add a custom link. The url is given by the link key.
+        - `link`: The link used when in `custom` role, will be ignored otherwise. 
+        You can add external link as well as internal link. For internal link, simply point to the html file in the custom theme folder. For example to add an about page with a custom icon:
+
+```json
+{
+    "label": {
+        "en": "About",
+        "fr": "A propos"
+    },
+    "icon": "/about.svg",
+    "position": "top",
+    "role": "custom",
+    "link": "/about.html"
+}
+```
+
+By default the menu is:
+
+```json
+[
+      {
+        "label": {
+                "en": "Home",
+                "fr": "Accueil"
+        },
+        "icon": "faHome",
+        "position": "top",
+        "role": "home"
+      },
+      {
+        "label": {
+                "en": "Resources",
+                "fr": "Ressources"
+        },
+        "icon": "faList",
+        "position": "top",
+        "role": "resources"
+      },
+      {
+        "label": {
+                "en": "Graphs",
+                "fr": "Graphiques"
+        },
+        "icon": "faChartArea",
+        "position": "top",
+        "role": "graphs"
+      },
+      {
+        "label": {
+                "en": "Search",
+                "fr": "recherche"
+        },
+        "icon": "faSearch",
+        "position": "top",
+        "role": "search"
+      },
+      {
+        "label": {
+                "en": "Admin",
+                "fr": "Admin"
+        },
+        "icon": "faCogs",
+        "position": "bottom",
+        "role": "admin"
+      },
+      {
+        "label": {
+                "en": "Sign in",
+                "fr": "Connexion"
+        },
+        "icon": "faSignInAlt",
+        "position": "bottom",
+        "role": "sign-in"
+      },
+      {
+        "label": {
+                "en": "Sign out",
+                "fr": "Déconnexion"
+        },
+        "icon": "faSignOutAlt",
+        "position": "bottom",
+        "role": "sign-out"
+      }
+]
+```
+
 - `naan`: Optional - used to autogenerate URIs (see [node-inist-ark](https://github.com/Inist-CNRS/node-inist-ark))
 - `subpublisher`: Optional - used to autogenerate URIs (see [node-inist-ark](https://github.com/Inist-CNRS/node-inist-ark))
 
