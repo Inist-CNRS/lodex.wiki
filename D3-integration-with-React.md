@@ -22,7 +22,7 @@ logics.
 Our component must render a blackbox for D3 so we will put a SVG during the render()
 event:
 
-```javascript
+```jsx
 render() {
     const { width, height, margin } = this.state;
     return (
