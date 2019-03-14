@@ -14,4 +14,4 @@ You can download the original layout from EzMaster to get started.
 
 
 # without ezmaster
-just copy `index.html` in `src/app/custom` 
+just copy `index.html` in [`src/app/custom`](https://github.com/Inist-CNRS/lodex/tree/master/src/app/custom)
