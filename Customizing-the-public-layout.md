@@ -1,7 +1,7 @@
 
 # with EzMaster
 you can upload one or more files to create your own public layout.
-The only requirement is to provide an `index.html` file containing `<div id="root"></div>` (as is).
+The only requirement is to provide an [`index.html`](https://github.com/Inist-CNRS/lodex/blob/master/src/app/custom/index.html) file containing `<div id="root"></div>` (as is).
 
 > **Note**: `index.html` must contain `</head>` and `</body>`. 
 
