@@ -11,7 +11,7 @@ as in any static file.
 
 > **Note**: you can even add other pages (which will be only static), that you can link to from the `index.html`, creating more of a theme than a simple layout. Pay attention to your links: don't include domaine names (use `/other_page.html`, not `http://mydomain.com/other_page.html`).
 
-## Constraints
+## constraints
 
 The only requirement is to provide an [`index.html`](https://github.com/Inist-CNRS/lodex/blob/master/src/app/custom/index.html) file containing `<div id="root"></div>` (as is).
 
