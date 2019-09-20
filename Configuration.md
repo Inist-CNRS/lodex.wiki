@@ -31,7 +31,7 @@ Each item contains:
         "fr": "A propos"
     },
     "icon": "/about.svg",
-    "position": "top",
+    "position": "left",
     "role": "custom",
     "link": "/about.html"
 }
