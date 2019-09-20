@@ -47,7 +47,7 @@ By default the menu is:
                 "fr": "Accueil"
         },
         "icon": "faHome",
-        "position": "top",
+        "position": "left",
         "role": "home"
       },
       {
@@ -56,7 +56,7 @@ By default the menu is:
                 "fr": "Ressources"
         },
         "icon": "faList",
-        "position": "top",
+        "position": "left",
         "role": "resources"
       },
       {
@@ -65,7 +65,7 @@ By default the menu is:
                 "fr": "Graphiques"
         },
         "icon": "faChartArea",
-        "position": "top",
+        "position": "advanced",
         "role": "graphs"
       },
       {
@@ -74,7 +74,7 @@ By default the menu is:
                 "fr": "recherche"
         },
         "icon": "faSearch",
-        "position": "top",
+        "position": "right",
         "role": "search"
       },
       {
@@ -83,7 +83,7 @@ By default the menu is:
                 "fr": "Admin"
         },
         "icon": "faCogs",
-        "position": "bottom",
+        "position": "advanced",
         "role": "admin"
       },
       {
@@ -92,7 +92,7 @@ By default the menu is:
                 "fr": "Connexion"
         },
         "icon": "faSignInAlt",
-        "position": "bottom",
+        "position": "advanced",
         "role": "sign-in"
       },
       {
@@ -101,7 +101,7 @@ By default the menu is:
                 "fr": "Déconnexion"
         },
         "icon": "faSignOutAlt",
-        "position": "bottom",
+        "position": "advanced",
         "role": "sign-out"
       }
 ]
