@@ -11,7 +11,7 @@ On EzMaster, you can edit the instance configuration:
 Each item contains:
     - label: An object to specify the menu label in each language eg: { "fr": "Accueil", "en": "Home" }
     - icon: The icon used in the menu, can be either a [fontAwesome](https://fontawesome.com/icons?d=gallery) icon name. Careful the name must be in camel case, so `fa-home` become `faHome`. Or a custom svg file added in the theme. Note that an icon loaded from a file will not change color on hover and active.
-    - position: Either `top` or `bottom`, tell where to display the menu item on the menu.
+    - position: `left`, `right` or `advanced`, tell where to display the menu item on the menu. If `advanced` is selected, the item will be added in the advanced menu.
     - role: The role of the menu, cab be either:
         - `home`: allow to navigate to the home of the site
         - `resources`: Allow to navigate to the list of resources (`/graph`)
