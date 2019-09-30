@@ -9,7 +9,8 @@ On EzMaster, you can edit the instance configuration:
 
 - `front.breadcrumb`: The list of the items displayed in the breadcrumb trail. The last item is not displayed on root page of the site. By default the list is empty.
 Each item contains:
-
+    - label: An object to specify the breadcrumb item label in each language eg: { "fr": "Accueil", "en": "Home" }
+    - url: the URL where to go
 ```json
  {
      "label": {
