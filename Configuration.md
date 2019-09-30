@@ -7,6 +7,19 @@ On EzMaster, you can edit the instance configuration:
 
 - `userAuth: { username, password }`: Optional - add username and password to restrict user access, omit to deactivate.
 
+- `front.breadcrumb`: The list of the items displayed in the breadcrumb trail. The last item is not displayed on root page of the site. By default the list is empty.
+Each item contains:
+
+```json
+ {
+     "label": {
+         "en": "Data Istex",
+         "fr": "Données Istex"
+      },
+      "url": "http://localhost:3000"
+ }
+```
+
 - `front.menu`: The list of item displayed in the site menu. The order of the item in the array is the order of item in the menu.
 Each item contains:
     - label: An object to specify the menu label in each language eg: { "fr": "Accueil", "en": "Home" }
