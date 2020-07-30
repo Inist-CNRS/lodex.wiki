@@ -153,7 +153,8 @@ For Vega is the same step like preceding but parts of it are different:
 
 + [ToolTips.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/shared/ToolTips.js)
   + `ToolTips.js` provide an eays way to manage custom tool tip in your code
-    + This class provide support for tooltip with 2 or 3 fleid
+    + This class provide support for tooltip with 2 or 3 field
+  + Exemple: [PieChartAdmin.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/src/app/js/formats/vega-lite/component/pie-chart/PieChartAdmin.js#L110-L119)
 
 + [chartUtils.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/chartsUtils.js)
   + `chartUtils.js` is a directory that contains a lot of useful constants/functions to standardize the code.
@@ -162,3 +163,4 @@ For Vega is the same step like preceding but parts of it are different:
     + `lodexOrderToIdOrder`: Convert the value order notation of lodex into an ID
     + `VALUES_ASC`: ID for an order by value with an ascending direction
     + And more...
+  + Exemple: [BarChartView.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/src/app/js/formats/vega-lite/component/bar-chart/BarChartView.js#L40-L71)
