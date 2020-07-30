@@ -2,6 +2,15 @@ You can add new formats to LODEX via [Vega-Lite](https://vega.github.io/vega-lit
 
 Before adding a new graphic you need to know how to add a new [format](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-format)
 
+### Table of Contents
+
++ [Adding a Vega-Lite graphic](#Adding-a-Vega-Lite-graphic)
+  + [Code organization (folder)](#Code-organization-(folder))
+  + [Creating the models](#Creating-the-models)
+  + [Create the view](#Create-the-view)
++ [Adding a Vega graphic](#Adding-a-Vega-graphic)
++ [Helper](#Helper)
+
 ## Adding a Vega-Lite graphic
 
 ### Code organization (folder)
@@ -10,6 +19,12 @@ Before adding a new graphic you need to know how to add a new [format](https://g
 + Models builder folder: `src/app/js/formats/vega-lite/models`
 + Models json folder: `src/app/js/formats/vega-lite/models/json`
 
+Definition:
+
++ Formats are just a [format](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-format)
++ Models builder are a javascript class that dynamically edit json Models
++ Models json are json file with the vega-lite spefication write into
+
 ### Creating the models
 
 Before create the models builder you need to create a Vega-Lite specification with [Vega-Lite Editor](https://vega.github.io/editor/#/custom/vega-lite), after creating specification add it into the `Models json folder` with `.vl.json` for the file extension.
@@ -17,7 +32,7 @@ Before create the models builder you need to create a Vega-Lite specification wi
 When specification is created, a builder must be constructed into the `Models builder folder`. This builder needs to extended the `BasicChart.js` .
 You need also to import you json into your builder with using `require`.
 
-#### After this step: your code must be close to this 
+#### After this step: your code must be close to this
 
 *note: `buildSpec` comes from `BasicChart`. `widthIn` is the size of the html container*
 
@@ -39,13 +54,11 @@ class MyChart extends BasicChart {
     }
 
     buildSpec(widthIn) {
-
         /*
 
         beautiful code here
 
         */
-
         return this.model;
     }
 }
@@ -134,3 +147,18 @@ For Vega is the same step like preceding but parts of it are different:
 + [Vega Editor](https://vega.github.io/editor/#/custom/vega)
 + `BasicChart.js` do not exist for the Vega version but normally you can extended it
 + Instead of `CustomActionVegaLite` use `CustomActionVega`
++ Instead of `vl.json` use `vg.json`
+
+## Helper
+
++ [ToolTips.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/shared/ToolTips.js)
+  + `ToolTips.js` provide an eays way to manage custom tool tip in your code
+    + This class provide support for tooltip with 2 or 3 fleid
+
++ [chartUtils.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/chartsUtils.js)
+  + `chartUtils.js` is a directory that contains a lot of useful constants/functions to standardize the code.
+  + List of useful constants/functions
+    + `lodexScaleToIdScale`: Convert the scale notation of lodex into an ID
+    + `lodexOrderToIdOrder`: Convert the value order notation of lodex into an ID
+    + `VALUES_ASC`: ID for an order by value with an ascending direction
+    + And more...
