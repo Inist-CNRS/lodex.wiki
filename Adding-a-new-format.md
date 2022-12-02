@@ -43,17 +43,29 @@ export default {
 };
 ```
 
-Finally add your new component into `src/app/formats/index.js`:
+Finally add your new component into `src/app/formats/formats.js`:
 
 ```js
 import uri from './uri';
 import custom from './custom';
 
-const components = {
-    uri,
-    custom, // add your component here.
-};
-...
+export const FORMATS_CATALOG = [
+    {
+        name: 'formatUri', // translation key for name
+        description: 'formatUriDescription', // translation key for description
+        componentName: 'uri',
+        component: uri,
+        type: 'url',
+    },
+    {
+        name: 'formatCustom',
+        description: 'formatCustomDescription',
+        componentName: 'custom',
+        component: custom,
+        type: 'other',
+    },
+    ...
+];
 ```
 
 > **NOTE** If your edition component does not have anything special to do, you can fallback to the default one
