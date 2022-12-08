@@ -6,7 +6,8 @@ You can add new enrichers to lodex. Enrichers are listed in `src/app/custom/enri
   "url": "https://affiliations-tools.services.inist.fr/v1/rnsr/json",
   "doc": "https://gitbucket.inist.fr/tdm/web-services/tree/master/affiliations-tools#v1%252frnsr%252fjson",
   "swagger": "https://openapi.services.inist.fr/?urls.primaryName=Structuration%20%26%20enrichissements%20d%27affiliations#/affiliations/post-v1-rnsr-conditor",
-  "objectifTDM": "https://test-objectif-tdm.inist.fr/2021/12/09/identifiants-rnsr-adresse/"
+  "objectifTDM": "https://test-objectif-tdm.inist.fr/2021/12/09/identifiants-rnsr-adresse/",
+  "type": "other"
 }
 ```
 
