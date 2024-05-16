@@ -4,6 +4,12 @@ LODEX has always allowed theming, but since LODEX 14.0.27 a dynamic system has b
 To allow this, a `themes` folder is available in the [src/app/custom/](https://github.com/Inist-CNRS/lodex/tree/master/src/app/custom) directory.
 And a `themes' configuration to enable or disable themes is available in the [config.json](https://github.com/Inist-CNRS/lodex/blob/master/config.json) file.
 
+## Terminology
+
+- Public Panel: Page generated with the dataset and model
+- Admin Panel: Page use to add a dataset and model
+- Root Panel: Page use to create instances
+
 ## How it work
 
 ### Theme structure
@@ -30,7 +36,7 @@ The theme file is the declaration of a theme, containing the name, description a
 
 The `version` corresponds to the LODEX theme system version, if the theme is not the same version, a message will be shown in the console and an outdated text will be added to the description. To see all the changes you can consult the changelog [bellow](#Changelog).
 
-The `name` and `description` are used to localise and describe the theme in LODEX backoffice.
+The `name` and `description` are used to localise and describe the theme in LODEX Admin Panel.
 
 The `files` are optional but allow you to override the `index.html` file and the theme palette, these files must be in the same directory as the theme file.
 
@@ -64,8 +70,8 @@ The `files` are optional but allow you to override the `index.html` file and the
 
 + Remove `restricted` from the LODEX theme file
 + Update color palette system
-+ Admin panel now use the file from System Theme (default)
-+ Public, Admin and Root now use the same css file as base `src/app/custom/themes/default/css/styles.css`
++ Admin Panel now use the file from System Theme (default)
++ Public Panel, Admin Panel and Root Panel now use the same css file as base `src/app/custom/themes/default/css/styles.css`
 
 #### Documentation
 
