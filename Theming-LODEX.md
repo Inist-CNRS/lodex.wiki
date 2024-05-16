@@ -72,6 +72,8 @@ The `files` are optional but allow you to override the `index.html` file and the
 + Update color palette system
 + Admin Panel now use the file from System Theme (default)
 + Public Panel, Admin Panel and Root Panel now use the same css file as base `src/app/custom/themes/default/css/styles.css`
++ Default background change from `#fff` to `#fafafa`
++ Paper background change from `#fff` to `#fafafa`
 
 #### Documentation
 
