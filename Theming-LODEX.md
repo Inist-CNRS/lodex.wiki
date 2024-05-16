@@ -64,7 +64,8 @@ The `files` are optional but allow you to override the `index.html` file and the
 
 + Remove `restricted` from the LODEX theme file
 + Update color palette system
-+ 
++ Admin panel now use the file from System Theme (default)
++ Public, Admin and Root now use the same css file as base `src/app/custom/themes/default/css/styles.css`
 
 #### Documentation
 
