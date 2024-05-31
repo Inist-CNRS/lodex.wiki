@@ -60,6 +60,14 @@ The `files` are optional but allow you to override the `index.html` file and the
 }
 ```
 
+### CSS Mimification
+
+To mimify css files you can use clean-css-cli via the included make command `make mimify-theme-css theme-mane/css-file-without-extension`
+or directly via the clean-css-cli `cleancss -o ./src/app/custom/themes/theme-mane/css-file.min.css ./src/app/custom/themes/theme-mane/css-file.css`.
+
+clean-css-cli is shiped with lodex as dev dependencies, if you want to mimify files without installing lodex you can install clean-css-cli via
+the following command `npm install -g clean-css-cli`.
+
 ## Changelog
 
 ### Version 3
