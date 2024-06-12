@@ -80,6 +80,23 @@ Public Panel (e.g.: custom title and summary to reflect the corpus dataset)
 This html index is an EJS files, we use ejs to provide templating to allow dynamic modification of the html inner
 content.
 
+In the EJS template you have access to the following variables:
+
+- `lodex`
+    - `version` (string) access to the current LODEX version
+    - `tenant` (string) access to the current tenant
+    - `istexApi` (url or an empty string if non-pertinent) access to the ISTEX api url if available
+    - `preload` (json as string) access to the preload stats of lodex
+    - `base`
+        - `href` (host with port, or an empty string if non-pertinent) access to the LODEX api host
+- `theme`
+    - `cssVariables` (string containing css) access to all css variables
+    - `base`
+        - `href` (host with port, or an empty string if non-pertinent) access to the lodex front host (pertinent in
+          development environment)
+- `custom` custom is an object use as a key value map containing all variables declared in `configuration.variables` and
+  in the Admin Panel.
+
 ### CSS Minification
 
 If you want to minify css you need to install clean-css-cli via the following command `npm install -g clean-css-cli`.
