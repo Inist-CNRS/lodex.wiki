@@ -151,6 +151,8 @@ The values are now editable via the instance configuration in the Admin Panel.
 
 ### Version 3
 
+*Available since [14.0.52](https://github.com/Inist-CNRS/lodex/releases/tag/v14.0.52)*
+
 #### Change
 
 - Remove `restricted` from the LODEX theme file
