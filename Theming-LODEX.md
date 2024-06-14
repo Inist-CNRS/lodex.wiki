@@ -106,9 +106,15 @@ files `cleancss -o ./src/app/custom/themes/theme-name/css-file.min.css ./src/app
 
 ## Changelog
 
+### Version 5
+
+#### Change
+
+- `theme.base.href` now target the current theme folder, this mean is not only pertinent in development environment
+
 ### Version 4
 
-### Change
+#### Change
 
 - Update theme file to have a future-proof structure
     - Remove `files.theme` and replace it to `configuration.files`
