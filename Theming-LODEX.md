@@ -106,13 +106,24 @@ files `cleancss -o ./src/app/custom/themes/theme-name/css-file.min.css ./src/app
 
 ## Changelog
 
+### Version 6
+
+#### Change
+
+- `theme.base.href` now target the theme folder
+- `theme.current.href` as been added and target the current theme folder, this variable target the `default` folder if the index has not been declared
+
 ### Version 5
+
+*Available since [14.0.54](https://github.com/Inist-CNRS/lodex/releases/tag/v14.0.54)*
 
 #### Change
 
 - `theme.base.href` now target the current theme folder, this mean is not only pertinent in development environment
 
 ### Version 4
+
+*Available since [14.0.54](https://github.com/Inist-CNRS/lodex/releases/tag/v14.0.54)*
 
 #### Change
 
