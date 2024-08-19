@@ -108,7 +108,7 @@ files `cleancss -o ./src/app/custom/themes/theme-name/css-file.min.css ./src/app
 
 ### Version 7
 
-*Version under-devloppement*
+*Version under-development*
 
 #### Change
 
