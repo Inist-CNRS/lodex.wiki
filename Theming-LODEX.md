@@ -106,7 +106,26 @@ files `cleancss -o ./src/app/custom/themes/theme-name/css-file.min.css ./src/app
 
 ## Changelog
 
+### Version 7
+
+*Version under-devloppement*
+
+#### Change
+
+Update the html structure
+
+- Home page now have `home-page` id.
+- Version compoments is now in the div with `body` id.
+- NavBar is now att the end of the content with the Version.
+- Update Version compoment to have `version` as id and change some internal html compoments
+- Add an upper div for the breadcrump with `breadcrump` as id
+- Breadcrump Item now handle https url not declared as external
+- Remove Version from Detail
+- Resource now have `resource-page` as id and `resource` as class and remove the redondent div was removed
+
 ### Version 6
+
+*Available since [14.0.55](https://github.com/Inist-CNRS/lodex/releases/tag/v14.0.55)*
 
 #### Change
 
