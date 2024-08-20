@@ -114,14 +114,17 @@ files `cleancss -o ./src/app/custom/themes/theme-name/css-file.min.css ./src/app
 
 Update the html structure
 
-- Home page now have `home-page` id.
-- Version compoments is now in the div with `body` id.
-- NavBar is now att the end of the content with the Version.
-- Update Version compoment to have `version` as id and change some internal html compoments
-- Add an upper div for the breadcrump with `breadcrump` as id
-- Breadcrump Item now handle https url not declared as external
-- Remove Version from Detail
-- Resource now have `resource-page` as id and `resource` as class and remove the redondent div was removed
+- Home pages now have `home-page` id.
+- Version Compoments is now at the end of the div with the `root` id.
+- NavBar is now at the end of the div with the `root` id.
+- Updated version compoment to have `version` as id and changed some internal html compoments.
+- Add a top div for the breadcrumb with `breadcrumb` as id.
+- Breadcrumb item now handles https url not declared as external.
+- Removed version from detail
+- Resource now has `resource-page` as id and `resource` as class and the redondent div has been removed.
+- Flatten HTML structure by removing app components (div with `page-page` and `body` class)
+- Add a div with `content` as id with a container inside that contains the page content.
+- Version, Breadcrumb and NavBar now have a container to handle left and right padding.
 
 ### Version 6
 
