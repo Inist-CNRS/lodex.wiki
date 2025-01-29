@@ -18,7 +18,8 @@ Each item contains:
          "en": "Data Istex",
          "fr": "Données Istex"
       },
-      "url": "http://localhost:3000"
+      "url": "http://localhost:3000",
+      "isExternal": false
  }
 ```
 
