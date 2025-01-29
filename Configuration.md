@@ -11,6 +11,7 @@ On EzMaster, you can edit the instance configuration:
 Each item contains:
     - label: An object to specify the breadcrumb item label in each language eg: { "fr": "Accueil", "en": "Home" }
     - url: the URL where to go
+    - isExternal :  the URL is external to the current website (true or false, default is false)
 ```json
  {
      "label": {
