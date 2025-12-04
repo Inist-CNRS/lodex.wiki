@@ -29,7 +29,7 @@ Definition:
 
 Before create the models builder you need to create a Vega-Lite specification with [Vega-Lite Editor](https://vega.github.io/editor/#/custom/vega-lite), after creating specification add it into the `Models json folder` with `.vl.json` for the file extension.
 
-When specification is created, a builder must be constructed into the `Models builder folder`. This builder needs to extended the `BasicChart.js` .
+When specification is created, a builder must be constructed into the `Models builder folder`. This builder needs to extended the `BasicChart.tsx` .
 You need also to import you json into your builder with using `require`.
 
 #### After this step: your code must be close to this
@@ -145,22 +145,22 @@ For Vega is the same step like preceding but parts of it are different:
 + Models builder folder: `packages/frontend-common/formats/vega/models`
 + Models json folder: `packages/frontend-common/formats/vega/models/json`
 + [Vega Editor](https://vega.github.io/editor/#/custom/vega)
-+ `BasicChart.js` do not exist for the Vega version but normally you can extended it
++ `BasicChart.tsx` do not exist for the Vega version but normally you can extended it
 + Instead of `CustomActionVegaLite` use `CustomActionVega`
 + Instead of `vl.json` use `vg.json`
 
 ## Helper
 
-+ [ToolTips.js](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/shared/ToolTips.js)
-  + `ToolTips.js` provide an eays way to manage custom tool tip in your code
++ [ToolTips.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/shared/ToolTips.tsx)
+  + `ToolTips.tsx` provide an eays way to manage custom tool tip in your code
     + This class provide support for tooltip with 2 or 3 field
-  + Exemple: [PieChartAdmin.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/packages/frontend-common/formats/vega-lite/component/pie-chart/PieChartAdmin.js#L110-L119)
+  + Exemple: [PieChartAdmin.tsx](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/packages/frontend-common/formats/vega-lite/component/pie-chart/PieChartAdmin.tsx#L110-L119)
 
-+ [chartUtils.js](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/chartsUtils.js)
-  + `chartUtils.js` is a directory that contains a lot of useful constants/functions to standardize the code.
++ [chartUtils.ts](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/chartsUtils.ts)
+  + `chartUtils.ts` is a directory that contains a lot of useful constants/functions to standardize the code.
   + List of useful constants/functions
     + `lodexScaleToIdScale`: Convert the scale notation of lodex into an ID
     + `lodexOrderToIdOrder`: Convert the value order notation of lodex into an ID
     + `VALUES_ASC`: ID for an order by value with an ascending direction
     + And more...
-  + Exemple: [BarChartView.js](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/vega-lite/component/bar-chart/BarChartView.js#L40-L71)
+  + Exemple: [BarChartView.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/vega-lite/component/bar-chart/BarChartView.ts#L40-L71)
