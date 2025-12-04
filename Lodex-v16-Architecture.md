@@ -25,9 +25,11 @@ Lodex v16 has been split into multiple packages in order to provide better maint
 
 Lodex V16 has been migrated to TypeScript for type safety and better detection of errors during build. The bundler was also updated to use [`Vite`](https://vite.dev/) instead of babel to fasten builds.
 
-The development environment starts one Vite instance for frontend applications and start the API using `tsx` in watch mode
+The development environment starts one `Vite` instance for frontend applications to compile the source code and start the API using `tsx` in watch mode.
 
 ### Production Environment
+
+In production environment, all applications are pre-built using `Vite` and served by API using SSR for front-end application
 
 ## Lodex Configuration
 
