@@ -1,9 +1,9 @@
 
 
-New transformers can be added in `src/common/transformers`
+New transformers can be added in `packages/common/src/transformers`
 
 ```js
-// src/common/transformers/COLUMN.js
+// packages/common/src/transformers/COLUMN.ts
 const transformation = (context, args) => {
     const sourceField = args.find(a => a.name === 'column');
 
@@ -65,8 +65,8 @@ In browser:
 
 To add method to the context, you need to edit the code in two place.
 
-- clientSide: in `src/app/lib/getDocumentTransformer`.
-- Serverside: in `src/api/services/getDocumentTransformer`, notice that you have access to ctx object from koa.
+- clientSide: in `packages/frontend-common/utils/getDocumentTransformer.ts`.
+- Serverside: in `packages/api/src/services/getDocumentTransformer.ts`, notice that you have access to ctx object from koa.
 
 #### arguments
 
