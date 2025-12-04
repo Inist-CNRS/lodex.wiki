@@ -1,5 +1,5 @@
 You can add new exporter to lodex.
-Exporter are added in the `src/api/exporters` directory.
+Exporter are added in the `packages/workers/src/exporters` directory.
 
 ```js
 const exporter = (config, fields, characteristics, stream, query) => {
