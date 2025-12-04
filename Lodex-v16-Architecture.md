@@ -2,6 +2,18 @@
 
 ## Packages
 
+Lodex v16 has been split into multiple packages in order to allow 
+
+### Common Packages
+
+### Applications
+
+## Environments
+
+### Development Environment
+
+### Production Environment
+
 ## Lodex Configuration
 
 ### Enrichers
