@@ -1,8 +1,8 @@
 You can add new formats to lodex.
 The formats determine the react component used to display a field on the front.
 
-Formats are added in the `src/app/js/formats` folder, in their own directory.
-Eg, to add an uri format create the `src/app/js/formats/uri` directory.
+Formats are added in the `packages/frontend-common/formats` folder, in their own directory.
+Eg, to add an uri format create the `packages/frontend-common/formats/uri` directory.
 A format is made of three mandatory components and one optional :
 
 1. a view component for the front
@@ -26,7 +26,7 @@ This will ensure that view components will always receive the values that they n
 You then add an index in your directory to expose them:
 
 ```js
-`src/app/formats/uri/index.js`
+`packages/frontend-common/formats/uri/index.js`
 import Component from './Component';
 import ListComponent from './ListComponent';
 import AdminComponent, { defaultArgs } from './AdminComponent';
@@ -43,7 +43,7 @@ export default {
 };
 ```
 
-Finally add your new component into `src/app/formats/formats.js`:
+Finally add your new component into `packages/frontend-common/formats/formats.js`:
 
 ```js
 import uri from './uri';
@@ -71,7 +71,7 @@ export const FORMATS_CATALOG = [
 > **NOTE** If your edition component does not have anything special to do, you can fallback to the default one
 
 ```js
-`src/app/formats/uri/index.js`
+`packages/frontend-common/formats/uri/index.js`
 import Component from './Component';
 import AdminComponent, { defaultArgs } from './AdminComponent';
 import EditionComponent from './EditionComponent';
