@@ -26,7 +26,7 @@ This will ensure that view components will always receive the values that they n
 You then add an index in your directory to expose them:
 
 ```js
-`packages/frontend-common/formats/uri/index.js`
+`packages/frontend-common/formats/uri/index.ts`
 import Component from './Component';
 import ListComponent from './ListComponent';
 import AdminComponent, { defaultArgs } from './AdminComponent';
@@ -43,7 +43,7 @@ export default {
 };
 ```
 
-Finally add your new component into `packages/frontend-common/formats/formats.js`:
+Finally add your new component into `packages/frontend-common/formats/formats.ts`:
 
 ```js
 import uri from './uri';
@@ -71,7 +71,7 @@ export const FORMATS_CATALOG = [
 > **NOTE** If your edition component does not have anything special to do, you can fallback to the default one
 
 ```js
-`packages/frontend-common/formats/uri/index.js`
+`packages/frontend-common/formats/uri/index.ts`
 import Component from './Component';
 import AdminComponent, { defaultArgs } from './AdminComponent';
 import EditionComponent from './EditionComponent';
