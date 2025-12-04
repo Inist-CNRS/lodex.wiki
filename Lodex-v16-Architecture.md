@@ -2,17 +2,30 @@
 
 ## Packages
 
-Lodex v16 has been split into multiple packages in order to allow 
+Lodex v16 has been split into multiple packages in order to provide better maintainability by separating front / admin (following SoC principles). There are two types of packages: applications and common packages:
+
+### Applications
+
+- API (`packages/api`): contains the server code for Lodex
+- Admin (`packages/admin-app`): contains admin app
+- Public (`packages/public-app`): contains user-facing application
+- Tenant Configuration (`packages/root-admin-app`): contains the app that allows to configure tenants
 
 ### Common Packages
 
-### Applications
+- `packages/common`: contains code used by API and front applications
+- `packages/frontend-common`: contains shared-code used by frontend and admin app
+- `packages/ezsLodex`: contains the built-in EZS extensions for Lodex
+- `packages/transformers`: contains the built-in transformers used by API
+- `packages/workers`: contains built-in workers (loaders, precomputers, exporters...) used by API
 
 ## Environments
 
 ### Development Environment
 
-Lodex V16 has been migrated to TypeScript for type safety and bertter detection of erreors during build.
+Lodex V16 has been migrated to TypeScript for type safety and better detection of errors during build. The bundler was also updated to use [`Vite`](https://vite.dev/) instead of babel to fasten builds.
+
+The development environment starts one Vite instance for frontend applications and start the API using `tsx` in watch mode
 
 ### Production Environment
 
