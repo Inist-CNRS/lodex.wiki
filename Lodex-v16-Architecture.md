@@ -12,6 +12,8 @@ Lodex v16 has been split into multiple packages in order to allow
 
 ### Development Environment
 
+Lodex V16 has been migrated to TypeScript for type safety and bertter detection of erreors during build.
+
 ### Production Environment
 
 ## Lodex Configuration
