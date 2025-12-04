@@ -1,29 +1,50 @@
 You can add new loaders to lodex.
-Loaders are added in the `src/api/loaders` directory.
+Loaders are added in the `packages/workers/src/loaders` directory.
 A loader receives a config and the uploaded file as a stream, and returns the modified stream.
 Example of a csv parser:
 
-```js
-// src/api/loaders/parseCsv.js
-import parseCsv from 'csv-parse';
+```ini
+# packages/workers/src/loaders/csv.ini
+append = pack
+label = csv
 
-export default config => stream =>
-    stream.pipe(parseCsv({
-        columns: true,
-        ...config,
-    }));
-```
+# load some plugins to activate some statements
+[use]
+plugin = basics
 
-Once the loader created, you also need to declare it in `src/api/loaders/index.js`
+[CSVParse]
 
-```js
-import parseCsv from './parseCsv'; // eslint-disable-line
+[CSVObject]
 
+# Ensures that each object contains an identification key (required by lodex)
+[swing]
+test = pick(['URI', 'uri']).pickBy(_.identity).isEmpty()
+[swing/identify]
 
-export default {
-    // ...
-    'csv': parseCsv,
-};
+# Ignore objects with duplicate URI
+[dedupe]
+ignore = true
+
+# Prevent keys from containing dot path notation (which is forbidden by nodejs mongoDB driver)
+[OBJFlatten]
+separator = fix('.')
+reverse = true
+safe = true
+
+# Uncomment to see each data sent to the database
+#[debug]
+
+# Add contextual metadata related to the import
+[assign]
+path = lodexStamp.importedDate
+value = fix(new Date()).thru(d => d.toDateString())
+path = lodexStamp.usedParser
+value = env('parser')
+path = lodexStamp.uploadedFilename
+value = env('source')
+path = uri
+value = get('uri').trim()
+
 
 ```
 
@@ -37,10 +58,9 @@ For example for the loader csv:
 
 ```json
 ...
-    "loader": {
-        "csv": {
-            "quote": "\"",
-            "delimiter": ";"
-        },
-...
+    "loaders": [
+        ...
+        "csv"
+        ...
+    ]
 ```
