@@ -15,9 +15,9 @@ Before adding a new graphic you need to know how to add a new [format](https://g
 
 ### Code organization (folder)
 
-+ Formats folder: `src/app/js/formats/vega-lite/component`
-+ Models builder folder: `src/app/js/formats/vega-lite/models`
-+ Models json folder: `src/app/js/formats/vega-lite/models/json`
++ Formats folder: `packages/frontend-common/formats/vega-lite/component`
++ Models builder folder: `packages/frontend-common/formats/vega-lite/models`
++ Models json folder: `packages/frontend-common/formats/vega-lite/models/json`
 
 Definition:
 
@@ -141,9 +141,9 @@ Most of the time you need to use `VEGA_LITE_DATA_INJECT_TYPE_A` for the injectio
 
 For Vega is the same step like preceding but parts of it are different:
 
-+ Formats folder: `src/app/js/formats/vega/component`
-+ Models builder folder: `src/app/js/formats/vega/models`
-+ Models json folder: `src/app/js/formats/vega/models/json`
++ Formats folder: `packages/frontend-common/formats/vega/component`
++ Models builder folder: `packages/frontend-common/formats/vega/models`
++ Models json folder: `packages/frontend-common/formats/vega/models/json`
 + [Vega Editor](https://vega.github.io/editor/#/custom/vega)
 + `BasicChart.js` do not exist for the Vega version but normally you can extended it
 + Instead of `CustomActionVegaLite` use `CustomActionVega`
@@ -151,16 +151,16 @@ For Vega is the same step like preceding but parts of it are different:
 
 ## Helper
 
-+ [ToolTips.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/shared/ToolTips.js)
++ [ToolTips.js](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/shared/ToolTips.js)
   + `ToolTips.js` provide an eays way to manage custom tool tip in your code
     + This class provide support for tooltip with 2 or 3 field
-  + Exemple: [PieChartAdmin.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/src/app/js/formats/vega-lite/component/pie-chart/PieChartAdmin.js#L110-L119)
+  + Exemple: [PieChartAdmin.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/packages/frontend-common/formats/vega-lite/component/pie-chart/PieChartAdmin.js#L110-L119)
 
-+ [chartUtils.js](https://github.com/Inist-CNRS/lodex/blob/master/src/app/js/formats/chartsUtils.js)
++ [chartUtils.js](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/chartsUtils.js)
   + `chartUtils.js` is a directory that contains a lot of useful constants/functions to standardize the code.
   + List of useful constants/functions
     + `lodexScaleToIdScale`: Convert the scale notation of lodex into an ID
     + `lodexOrderToIdOrder`: Convert the value order notation of lodex into an ID
     + `VALUES_ASC`: ID for an order by value with an ascending direction
     + And more...
-  + Exemple: [BarChartView.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/src/app/js/formats/vega-lite/component/bar-chart/BarChartView.js#L40-L71)
+  + Exemple: [BarChartView.js](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/packages/frontend-common/formats/vega-lite/component/bar-chart/BarChartView.js#L40-L71)
