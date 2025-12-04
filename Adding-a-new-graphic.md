@@ -163,4 +163,4 @@ For Vega is the same step like preceding but parts of it are different:
     + `lodexOrderToIdOrder`: Convert the value order notation of lodex into an ID
     + `VALUES_ASC`: ID for an order by value with an ascending direction
     + And more...
-  + Exemple: [BarChartView.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/vega-lite/component/bar-chart/BarChartView.ts#L40-L71)
+  + Exemple: [BarChartView.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/vega-lite/component/bar-chart/BarChartView.tsx#L40-L71)
