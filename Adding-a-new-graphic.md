@@ -154,7 +154,7 @@ For Vega is the same step like preceding but parts of it are different:
 + [ToolTips.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/shared/ToolTips.tsx)
   + `ToolTips.tsx` provide an eays way to manage custom tool tip in your code
     + This class provide support for tooltip with 2 or 3 field
-  + Exemple: [PieChartAdmin.tsx](https://github.com/Inist-CNRS/lodex/blob/22ec4ee3d775961edfebf888a5d9aed51964abe2/packages/frontend-common/formats/vega-lite/component/pie-chart/PieChartAdmin.tsx#L110-L119)
+  + Exemple: [PieChartAdmin.tsx](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/vega-lite/component/pie-chart/PieChartAdmin.tsx#L110-L119)
 
 + [chartUtils.ts](https://github.com/Inist-CNRS/lodex/blob/master/packages/frontend-common/formats/chartsUtils.ts)
   + `chartUtils.ts` is a directory that contains a lot of useful constants/functions to standardize the code.
