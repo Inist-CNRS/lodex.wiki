@@ -2,7 +2,7 @@
 
 ## Packages
 
-Lodex v16 has been split into multiple packages in order to provide better maintainability by separating front / admin (following SoC principles). There are two types of packages: applications and common packages:
+Lodex v16 has been split into multiple packages in order to provide better maintainability by separating front / admin (following Separation of Concern principles). There are two types of packages: applications and common packages:
 
 ### Applications
 
