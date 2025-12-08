@@ -114,17 +114,6 @@ or
 
 - `query`: the request query
 
-You also need to declare the exporter in `src/api/exporters/index.js`.
-
-```js
-import newExporter from './newExporter';
-export default {
-    //...
-    'new': newExporter,
-};
-```
-
-note that the key determine the name of the exporter
 The exporters must be declared on a per instance basis in the config file.
 Simply add your exporter name in the exporters array, and it will appear in the export menu.
 
