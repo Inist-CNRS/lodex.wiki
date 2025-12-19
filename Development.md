@@ -51,3 +51,13 @@ To execute all tests, run the following command:
 
 ```sh
 make test
+```
+
+## Build new version
+
+Use `npm version` with semantic tag: major, minor, patch
+
+For example : 
+```sh
+npm version patch
+```
