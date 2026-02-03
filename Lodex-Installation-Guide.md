@@ -18,12 +18,10 @@ Bash
 wget https://raw.githubusercontent.com/Inist-CNRS/lodex/refs/tags/v16.10.4/docker-compose.yml
 
 # 2. Deploy the stack in detached mode  
-docker-compose up \-d
+docker-compose up -d
 ```
 
-## ---
-
-**Configuration**
+## Configuration
 
 While Lodex runs with default settings out of the box, a **production deployment** requires specific environment variables to be tuned. These variables are defined within the docker-compose.yml file.
 
@@ -38,7 +36,7 @@ If the server is behind a corporate firewall, configure the standard outbound pr
 ### **2\. Administrative Authentication**
 
 These credentials grant "Super Admin" privileges, allowing the user to manage (create/delete) all Lodex instances.  
-\[\!IMPORTANT\]  
+
 **Security Warning:** Change these defaults immediately and ensure they are not committed to public repositories.
 
 | Variable       | Description                         |
