@@ -1,63 +1,121 @@
+This guide covers the steps required to set up a local development environment for Lodex using the provided `Makefile` abstractions.
 
+## 🛠 Prerequisites
 
-First, run the following command to install dependencies:
+Before starting, ensure you have the following installed on your host machine:
 
-```sh
+- **Docker** & **Docker Compose**
+
+- **Make** (build automation tool)
+
+- **Node.js** (matching the version specified in `.nvmrc` or `package.json`)
+
+---
+
+## 🚀 Quick Start
+
+Follow these steps to initialize and launch the development stack:
+
+### 1. Install Dependencies
+
+Initialize the project by installing necessary Node.js dependencies:
+
+Bash
+
+```
 make install
 ```
 
-Then, starts the development environment by running:
+### 2. Launch the Stack
 
-```sh
+Start the development containers. Note that the first execution may take several minutes as Docker images are built and layers are cached.
+
+Bash
+
+```
 make run-dev
 ```
 
-This will initialize the docker containers which can take some time.
-When done, three containers will be running:
+### 3. Active Services
 
-- `lodex_mongo_1`: the mongo server
-- `lodex_server_1`: the API server (node process) running at `http://localhost:3000`
-- `lodex_devserver_1`: the webpack server for the frontend running at `http://localhost:8080`
+Once the stack is up, the following containers will be active:
 
-The default username and password are specified in the `./config.json` file along with default `naan` and `subpublisher` for ARK generation.
+| **Container Name**  | **Service Description**           | **Access URL**          |
+| ------------------- | --------------------------------- | ----------------------- |
+| `lodex_server_1`    | **API Server** (Node.js process)  | `http://localhost:3000` |
+| `lodex_devserver_1` | **Frontend** (Webpack Dev Server) | `http://localhost:8080` |
+| `lodex_mongo_1`     | **MongoDB Instance**              | `localhost:27017`       |
 
-To access the mongo shell, run:
+**Authentication:** Default credentials, as well as ARK generation parameters (`naan` and `subpublisher`), are defined in the `./config.json` file.
 
-```sh
+---
+
+## 📦 Dependency Management
+
+To maintain consistency between environments and prevent `package-lock.json` corruption, **do not run `npm install` directly on your host machine.**
+
+Always use the containerized npm environment:
+
+Bash
+
+```
+# Correct way to add a new package
+make npm 'install <package-name>'
+```
+
+---
+
+## 🗄 Database Management
+
+### Direct Access
+
+To enter the interactive MongoDB shell:
+
+Bash
+
+```
 make mongo-shell
 ```
-### New package installation
 
-To prevent polluting `package-lock.json`, every developer should use the npm in the docker image.
+### Resetting the Environment
 
-There is a simple way to do that, instead of `npm install package`, use:
+If you need to clear the state of your application during development, use the following commands:
 
-```sh
-make npm 'install package'
+- **`make clear-publication`**: Removes all published data while preserving your uploaded datasets and data models.
+
+- **`make clear-database`**: Full reset. Wipes the entire MongoDB database.
+
+---
+
+## 🧪 Testing & Quality Assurance
+
+Ensure your development environment is fully initialized before running tests.
+
+To execute the complete test suite:
+
+Bash
+
 ```
-
-### Database reset
-
-During development, you may need to get an application state, where no data is published.
-
-- `make clear-publication`: just clear the published data but keep your uploaded dataset and your model
-- `make clear-database`: clear the whole database
-
-## Tests
-
-Ensure you initialized the development environment first.
-
-To execute all tests, run the following command:
-
-```sh
 make test
 ```
 
-## Build new version
+---
 
-Use `npm version` with semantic tag: major, minor, patch
+## 🚀 Releasing a New Version
 
-For example : 
-```sh
-npm version patch
+Lodex follows **Semantic Versioning (SemVer)**. When you are ready to build a new version, use the `npm version` command to automate tag creation and version bumping.
+
+Bash
+
 ```
+# For bug fixes (16.10.4 -> 16.10.5)
+npm version patch
+
+# For new features (16.10.4 -> 16.11.0)
+npm version minor
+
+# For breaking changes (16.10.4 -> 17.0.0)
+npm version major
+```
+
+
