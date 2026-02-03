@@ -10,8 +10,8 @@
 
 - ***Lodex Core**: The Node.js application handling the logic, rendering, and API.*
 - ***MongoDB**: The primary NoSQL storage for your data instances and configurations.*
-- ***ezs server**: Used to transform an enrich JSON data .* 
-- **redis server**: Used to orchestrate background tasks with Bulljs
+- ***EZS server**: Used to transform an enrich JSON data .* 
+- ***Redis server**: Used to orchestrate background tasks with Bulljs.*
   
 ### ***Key Features***
   
