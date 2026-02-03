@@ -21,6 +21,25 @@ wget https://raw.githubusercontent.com/Inist-CNRS/lodex/refs/tags/v16.10.4/docke
 docker-compose up -d
 ```
 
+### Alternative ways 
+
+#### with git
+
+```bash
+git clone https://github.com/Inist-CNRS/lodex.git
+cd lodex
+make start
+```
+
+#### with zip file 
+
+```bash
+wget https://github.com/Inist-CNRS/lodex/archive/refs/tags/v14.0.18-alpha.zip
+unzip v14.0.18-alpha.zip
+cd lodex-14.0.18-alpha
+make start
+```
+
 ## Configuration
 
 While Lodex runs with default settings out of the box, a **production deployment** requires specific environment variables to be tuned. These variables are defined within the docker-compose.yml file.
