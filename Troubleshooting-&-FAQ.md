@@ -13,7 +13,7 @@ This page addresses common issues encountered during the deployment and operatio
 
 * **Solution**: Modify the ports mapping in your docker-compose.yml to use an available port (e.g., 8080:3000).
   
-  ### **2\. Database Connectivity**
+### **2\. Database Connectivity**
 
 **Error: MongoNetworkError: failed to connect to server**
 
@@ -35,6 +35,20 @@ docker-compose logs -f lodex
 # View the last 100 lines of logs
 
 docker-compose logs --tail=100
+```
+
+### **4 Pre-calculation Stuck at 50%**
+If a pre-calculation process remains indefinitely stuck at 50%, it is almost certainly due to a callback communication failure.
+When Lodex triggers a pre-calculation, it sends a request to an external web service. Once the service finishes processing, it attempts to "call back" to Lodex to deliver the results. If the web service cannot reach your Lodex instance—often because of firewalls, a local network restriction, or an incorrect address—the progress bar will hang at the halfway point, waiting for a response that never arrives.
+To resolve this, you must adjust the PRECOMPUTED_URL environment variable in your docker-compose.yml. This variable must be set to the publicly accessible URL or the specific network address of your Lodex instance that the web service is capable of reaching.
+Example Configuration:
+
+```YAML
+services:
+  lodex:
+    environment:
+      # Ensure this URL is reachable by the external web service
+      - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
 
 ### **4\. Frequently Asked Questions**
