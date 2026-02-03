@@ -54,7 +54,3 @@ These credentials grant "Super Admin" privileges, allowing the user to manage (c
 |:----------------------- |:------------------------------------------------------------------------------------------------------------------------------ |
 | PRECOMPUTED\_URL        | The callback URL used for asynchronous pre-calculation web services. (Optional: default usually suffices).                     |
 | MONGO\_DATABASE\_PREFIX | Defines a prefix for MongoDB collections. Use this if you are hosting multiple Lodex environments on a single MongoDB cluster. |
-
----
-
-Would you like me to add a section on how to update Lodex to a newer version or how to view the container logs
