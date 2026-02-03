@@ -1,7 +1,7 @@
 ## **🚀 Getting Started**
 
 * [Introduction & Overview](https://github.com/Inist-CNRS/lodex/wiki)
-* [**Lodex Installation Guide**](https://github.com/Inist-CNRS/lodex/wiki/Lodex-Installation-Guide)  
+* [Lodex Installation Guide](https://github.com/Inist-CNRS/lodex/wiki/Lodex-Installation-Guide)  
 * [Configuration](https://github.com/Inist-CNRS/lodex/wiki/Configuration)  
 * [Development Environment](https://github.com/Inist-CNRS/lodex/wiki/Development)
 
