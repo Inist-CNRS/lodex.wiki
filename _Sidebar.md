@@ -2,7 +2,7 @@
 
 * [Introduction & Overview](https://www.google.com/search?q=Introduction) *(New)*  
 * [**Lodex Installation Guide**](https://www.google.com/search?q=Lodex-Installation-Guide)  
-* [Configuration](https://www.google.com/search?q=Configuration)  
+* [Configuration](https://github.com/Inist-CNRS/lodex/wiki/Configuration)  
 * [Development Environment](https://www.google.com/search?q=Development)
 
 ## **🎨 User Interface & Design**
@@ -14,15 +14,15 @@
 ## **🔧 Extending Lodex**
 
 * **Data Ingestion**  
-  * [Adding a new Loader](https://www.google.com/search?q=Adding-a-new-loader)  
-  * [Adding Transformers](https://www.google.com/search?q=Adding-transformers)  
+  * [Adding a new Loader](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-loader)  
+  * [Adding Transformers](https://github.com/Inist-CNRS/lodex/wiki/Adding-transformers)  
 * **Processing & Logic**  
-  * [Adding a new Routine](https://www.google.com/search?q=Adding-a-new-Routine)  
-  * [Adding a new Enricher](https://www.google.com/search?q=Adding-a-new-enricher)  
+  * [Adding a new Routine](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-Routine)  
+  * [Adding a new Enricher](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-enricher)  
 * **Data Output**  
-  * [Adding a new Graphic](https://www.google.com/search?q=Adding-a-new-graphic)  
-  * [Adding a new Exporter](https://www.google.com/search?q=Adding-new-exporter)  
-  * [Adding a new Format](https://www.google.com/search?q=Adding-a-new-format)
+  * [Adding a new Graphic](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-graphic)  
+  * [Adding a new Exporter](https://github.com/Inist-CNRS/lodex/wiki/Adding-new-exporter)  
+  * [Adding a new Format](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-format)
 
 ## **🏗️ Architecture & Advanced**
 
