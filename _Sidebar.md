@@ -28,4 +28,4 @@
 
 * [Lodex v16 Architecture](https://github.com/Inist-CNRS/lodex/wiki/Lodex-v16-Architecture)  
 * [API & Web Services](https://www.google.com/search?q=API-Reference) *(New)*  
-* [Troubleshooting](https://github.com/Inist-CNRS/lodex/wiki/Troubleshooting)
+* [Troubleshooting & FAQ](https://github.com/Inist-CNRS/lodex/wiki/%F0%9F%9B%A0%EF%B8%8F--Troubleshooting-&-FAQ)
