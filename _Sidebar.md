@@ -1,15 +1,15 @@
 ## **🚀 Getting Started**
 
-* [Introduction & Overview](https://www.google.com/search?q=Introduction) *(New)*  
-* [**Lodex Installation Guide**](https://www.google.com/search?q=Lodex-Installation-Guide)  
+* [Introduction & Overview](https://github.com/Inist-CNRS/lodex/wiki)
+* [**Lodex Installation Guide**](https://github.com/Inist-CNRS/lodex/wiki/Lodex-Installation-Guide)  
 * [Configuration](https://github.com/Inist-CNRS/lodex/wiki/Configuration)  
-* [Development Environment](https://www.google.com/search?q=Development)
+* [Development Environment](https://github.com/Inist-CNRS/lodex/wiki/Development)
 
 ## **🎨 User Interface & Design**
 
-* [Theming LODEX](https://www.google.com/search?q=Theming-LODEX)  
-* [Customizing the Public Layout](https://www.google.com/search?q=Customizing-the-public-layout)  
-* [D3 Integration with React](https://www.google.com/search?q=D3-integration-with-React)
+* [Theming LODEX](https://github.com/Inist-CNRS/lodex/wiki/Theming-LODEX)  
+* [Customizing the Public Layout](https://github.com/Inist-CNRS/lodex/wiki/Customizing-the-public-layout)  
+* [D3 Integration with React](https://github.com/Inist-CNRS/lodex/wiki/D3-integration-with-React)
 
 ## **🔧 Extending Lodex**
 
@@ -26,6 +26,6 @@
 
 ## **🏗️ Architecture & Advanced**
 
-* [Lodex v16 Architecture](https://www.google.com/search?q=Lodex-v16-Architecture)  
+* [Lodex v16 Architecture](https://github.com/Inist-CNRS/lodex/wiki/Lodex-v16-Architecture)  
 * [API & Web Services](https://www.google.com/search?q=API-Reference) *(New)*  
-* [Troubleshooting & FAQ](https://www.google.com/search?q=Troubleshooting) *(New)*
+* [Troubleshooting](https://github.com/Inist-CNRS/lodex/wiki/Troubleshooting)
