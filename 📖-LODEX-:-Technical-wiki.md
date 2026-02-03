@@ -9,17 +9,12 @@
 *Lodex operates as a containerized stack, ensuring consistency across different environments.*
 
 - ***Lodex Core**: The Node.js application handling the logic, rendering, and API.*
-  
 - ***MongoDB**: The primary NoSQL storage for your data instances and configurations.*
-  
-- ***ezs server**: Used to transform an enrich JSON data .*
-  
+- ***ezs server**: Used to transform an enrich JSON data .* 
 - **redis server**: Used to orchestrate background tasks with Bulljs
   
-  ### ***Key Features***
+### ***Key Features***
   
 - ***Dynamic Theming**: Fully customizable public interfaces.*
-  
 - ***Extensible Pipeline**: Add custom loaders, transformers, and exporters.*
-  
 - ***Data Visualization**: Integrated D3.js and React components for interactive charts.*
