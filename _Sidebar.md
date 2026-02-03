@@ -27,5 +27,4 @@
 ## **🏗️ Architecture & Advanced**
 
 * [Lodex v16 Architecture](https://github.com/Inist-CNRS/lodex/wiki/Lodex-v16-Architecture)  
-* [API & Web Services](https://www.google.com/search?q=API-Reference) *(New)*  
 * [Troubleshooting & FAQ](https://github.com/Inist-CNRS/lodex/wiki/Troubleshooting-&-FAQ)
