@@ -91,13 +91,44 @@ If you need to clear the state of your application during development, use the f
 
 Ensure your development environment is fully initialized before running tests.
 
-To execute the complete test suite:
+#### Clone and install
 
-Bash
+```bash
+git clone https://github.com/Inist-CNRS/lodex.git
+cd lodex
+make install
+```
 
+#### Run dev server
+
+```bash
+make run-dev
 ```
-make test
+
+Go to <http://localhost:3000/instances> and log in using the credentials `root`/`secret`.
+From there, you can create a new instance (tenant) on the instances page in order to publish new datasets and models.
+
+Note: Upon instance creation, the default user/password combination is set to `admin`/`secret`.
+
+#### Run test suite
+
+Different tests can be run to verify that changes made to the source code at various levels do not cause any issues in the application.
+
+- The `test-unit` suite focuses on testing individual functions and systems without considering the entire application.
+- The `test-api-e2e` suite aims to test the API without taking the frontend into consideration.
+- The `test-e2e` suite's goal is to test various scenarios with both the frontend and backend in mind.
+
+```bash
+make test-unit
+make test-api-e2e
+make test-e2e # Those tests may take up to 30 minutes to complete.
+
+make test # Run all of the above tests
 ```
+
+Note: You can disable end-to-end tests in the `make test` command by setting the `DISABLE_E2E_TESTS` environment variable to `true`.
+
+
 
 ---
 
