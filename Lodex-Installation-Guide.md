@@ -50,3 +50,29 @@ These credentials grant "Super Admin" privileges, allowing the user to manage (c
 |:----------------------- |:------------------------------------------------------------------------------------------------------------------------------ |
 | PRECOMPUTED\_URL        | The callback URL used for asynchronous pre-calculation web services. (Optional: default usually suffices).                     |
 | MONGO\_DATABASE\_PREFIX | Defines a prefix for MongoDB collections. Use this if you are hosting multiple Lodex environments on a single MongoDB cluster. |
+
+
+
+## Data storage
+
+In a production environment, Docker containers are ephemeral by design, meaning any data stored inside them is lost if the container is removed. To ensure your database survives updates and restarts, you must use **Docker Volumes** or **Bind Mounts** to persist the MongoDB data on the host machine’s physical storage. By mapping the container's internal data directory—located at `/data/db`—to a specific path on your server, you ensure that the database files remain intact regardless of the container's lifecycle.
+
+To implement this, modify the `mongo` service in your `docker-compose.yml` file as follows:
+
+
+
+```YAML
+services:
+  mongodb:
+    image: mongo:latest
+    volumes:
+      # Maps the host folder './lodex-data' to the MongoDB data directory
+      - ./lodex-data:/data/db
+    restart: always
+```
+
+
+> 
+> **Permissions:** Ensure that the user running Docker has the necessary read/write permissions for the host directory (e.g., `./lodex-data`). On Linux systems, you may need to use `chown` to adjust ownership if the container fails to write to the volume.
+
+
