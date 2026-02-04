@@ -2,7 +2,7 @@
 
 ### 1. Model Compatibility
 
-Your existing JSON models are compatible and can be loaded into version 14. However, you may need to perform minor manual adjustments to ensure everything functions correctly.
+Even the oldest models are compatible with the latest versions. However, you may need to perform minor manual adjustments to ensure everything functions correctly.
 
 ### 2. Rendering Engine Changes
 
