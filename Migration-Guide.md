@@ -34,7 +34,7 @@ To move your data from v12 to v14 (or v15/v16), you can choose between an automa
 
 We provide a dedicated shell script to handle the renaming of database collections automatically. This is the fastest way to migrate an existing instance.
 
-* **Migration Script:** [`[migrate-tenant.sh](https://www.google.com/search?q=%5Bhttps://github.com/Inist-CNRS/lodex/blob/master/bin/migrate-tenant.sh%5D(https://github.com/Inist-CNRS/lodex/blob/master/bin/migrate-tenant.sh))`](https://www.google.com/search?q=%5Bhttps://github.com/Inist-CNRS/lodex/blob/master/bin/migrate-tenant.sh%5D(https://github.com/Inist-CNRS/lodex/blob/master/bin/migrate-tenant.sh))
+* **Migration Script:** [migrate-tenant.sh](https://github.com/Inist-CNRS/lodex/blob/master/bin/migrate-tenant.sh)
 
 **Instructions:**
 
