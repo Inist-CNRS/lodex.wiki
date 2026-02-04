@@ -27,4 +27,6 @@
 ## **🏗️ Architecture & Advanced**
 
 * [Lodex v16 Architecture](https://github.com/Inist-CNRS/lodex/wiki/Lodex-v16-Architecture)  
+* [Migration guide](https://github.com/Inist-CNRS/lodex/wiki/Migration-Guide)
 * [Troubleshooting & FAQ](https://github.com/Inist-CNRS/lodex/wiki/Troubleshooting)
+
