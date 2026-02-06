@@ -82,13 +82,12 @@ To implement this, modify the `mongo` service in your `docker-compose.yml` file 
 
 ```YAML
 services:
-  mongodb:
+  mongo:
     image: mongo:latest
     user: "${UID}:${GID}"
     volumes:
       # Maps the host folder './lodex-data' to the MongoDB data directory
       - ./lodex-data:/data/db
-    restart: always
 ```
 
 
