@@ -95,3 +95,18 @@ services:
 > **Permissions:** Ensure that the user running Docker has the necessary read/write permissions for the host directory (e.g., `./lodex-data`). On Linux systems, you may need to use `chown` to adjust ownership if the container fails to write to the volume.
 
 
+## Log Management
+
+In a production environment, container logs can grow indefinitely, eventually consuming all available disk space. To prevent this, we recommend mounting the application logs to a host directory and managing them with the system's native logrotate utility.
+
+To externalize logs, add a volume mapping to your lodex service in the docker-compose.yml file. This ensures logs are written directly to your server's filesystem rather than inside the container's writable layer.
+YAML
+
+```yaml
+services:
+  lodex:
+    # ... other settings
+    volumes:
+      - ./logs:/app/log # Maps internal application logs to the local 'logs' folder
+
+```
