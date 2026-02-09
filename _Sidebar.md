@@ -13,15 +13,14 @@
 
 ## **🔧 Extending Lodex**
 
-* **Data Ingestion**  
+* **Data Processing**  
   * [Adding a new Loader](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-loader)  
-  * [Adding Transformers](https://github.com/Inist-CNRS/lodex/wiki/Adding-transformers)  
-* **Processing & Logic**  
-  * [Adding a new Routine](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-Routine)  
-  * [Adding a new Enricher](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-enricher)  
-* **Data Output**  
-  * [Adding a new Graphic](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-graphic)  
+  * [Adding a new Enricher](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-enricher)
+  * [Adding a new Routine](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-Routine)    
   * [Adding a new Exporter](https://github.com/Inist-CNRS/lodex/wiki/Adding-new-exporter)  
+* **Data Output**  
+  * [Adding a new Transformers](https://github.com/Inist-CNRS/lodex/wiki/Adding-transformers)  
+  * [Adding a new Graphic](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-graphic)  
   * [Adding a new Format](https://github.com/Inist-CNRS/lodex/wiki/Adding-a-new-format)
 
 ## **🏗️ Architecture & Advanced**
