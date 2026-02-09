@@ -51,9 +51,45 @@ services:
       - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
 
-### **4\. Frequently Asked Questions**
+### **4\. Common Errors**
+
+### Error: "The pipe has not received any data"
+
+If you encounter the error message `The pipe has not received any data for 12000 milliseconds` in your logs, it indicates that a data processing task has been terminated by a **timeout**.
+
+#### Symptoms
+
+- **During data enrichment:** The process stops abruptly when calling external web services.
+  
+- **On the dashboard:** A chart fails to load, displaying the UI message: *"An error occurred while trying to fetch chart data"* (French: *"Une erreur est survenue en essayant de récupérer les données du graphique"*).
+  
+
+#### Why this happens
+
+Lodex uses a streaming pipeline mechanism to process data. To prevent system resources from being locked indefinitely by hanging processes, Lodex is configured to automatically kill any "pipe" that does not produce or receive data within a specific timeframe (defaulting to 12,000ms or 12 seconds).
+
+When performing complex calculations on large datasets or waiting for a slow external API (enricher), this threshold might be reached before the first chunk of data is returned.
+
+#### Solution: Increasing the Timeout
+
+To allow complex or high-volume tasks to complete, you need to increase the processing timeout. This is done by adjusting the relevant config parameter.
+
+```json
+   "ezs": {
+        "timeout": 30000
+    }
+```
+
+After updating the variable, restart your Lodex for the changes to take effect.
+
+
+### **5\. Frequently Asked Questions**
 
 * **How do I reset the Super Admin password?**  
   Update the ROOT\_PASSWORD variable in your docker-compose.yml and run docker-compose up \-d to recreate the container.  
 * **Where is my data stored?**  
   By default, data is stored within Docker volumes. For production, ensure you have mapped these to host directories in the volumes section of your compose file.
+
+
+
+
