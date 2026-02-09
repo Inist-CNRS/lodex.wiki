@@ -45,7 +45,7 @@ The precompute catalog is available in the same file as Lodex v15: `src/app/cust
 
 Lodex themes are stored in the same directory as Lodex v15: `src/app/custom/themes`.
 
-### Configuration
+### Technical
 
 Technical configuration is handled by [node-config](https://github.com/lorenwest/node-config) and is located
 inside `./config`:
@@ -66,7 +66,7 @@ The expected configuration contains:
   - `expiresIn`: Number - expiration delay of the JWT token in milliseconds
 - (...)
 
-## Custom Configuration
+### Custom Configuration
 
 Lodex v16 still supports custom configuration paths from Lodex v15
 - `/app/src/app/custom/exporters/`
