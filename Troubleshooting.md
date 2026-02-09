@@ -51,7 +51,7 @@ services:
       - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
 
-### **4\. Error: "The pipe has not received any data"
+### **5\. Error: "The pipe has not received any data"**
 
 If you encounter the error message `The pipe has not received any data for 12000 milliseconds` in your logs, it indicates that a data processing task has been terminated by a **timeout**.
 
@@ -81,7 +81,7 @@ To allow complex or high-volume tasks to complete, you need to increase the proc
 After updating the variable, restart your Lodex for the changes to take effect.
 
 
-### **5\. Frequently Asked Questions**
+### **6\. Frequently Asked Questions**
 
 * **How do I reset the Super Admin password?**  
   Update the ROOT\_PASSWORD variable in your docker-compose.yml and run docker-compose up \-d to recreate the container.  
