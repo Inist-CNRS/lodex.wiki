@@ -51,9 +51,7 @@ services:
       - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
 
-### **4\. Common Errors**
-
-### Error: "The pipe has not received any data"
+### **4\. Error: "The pipe has not received any data"
 
 If you encounter the error message `The pipe has not received any data for 12000 milliseconds` in your logs, it indicates that a data processing task has been terminated by a **timeout**.
 
