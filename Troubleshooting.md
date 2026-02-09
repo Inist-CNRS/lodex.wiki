@@ -63,16 +63,7 @@ To allow complex or high-volume tasks to complete, you need to increase the proc
 After updating the variable, restart your Lodex for the changes to take effect.
 
 
-### **Frequently Asked Questions**
-
-* **How do I reset the Super Admin password?**  
-  Update the ROOT\_PASSWORD variable in your docker-compose.yml and run docker-compose up \-d to recreate the container.  
-* **Where is my data stored?**  
-  By default, data is stored within Docker volumes. For production, ensure you have mapped these to host directories in the volumes section of your compose file.
-
-
-
-
+---
 ### **Debugging via Logs**
 
 If Lodex isn't behaving as expected, the logs are your best friend. Use the following commands to inspect the internal processes:
