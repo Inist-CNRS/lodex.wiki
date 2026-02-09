@@ -19,9 +19,9 @@ This page addresses common issues encountered during the deployment and operatio
 
 Lodex fails to connect to the database, start by verifying the operational status of your database container using the command docker-compose ps. This command allows you to confirm that the MongoDB service is listed as "Up" or "Healthy"; if it is restarting or exited, Lodex will be unable to establish a connection.
 
-Beyond container health, connection failures often stem from misconfigured network parameters. You must verify that the MONGO_HOST environment variable is correctly defined; in a standard Docker Compose setup, this should match the service name of your database (e.g., mongodb). If this host address is incorrect, the internal connection string will fail to resolve.
+Beyond container health, connection failures often stem from misconfigured network parameters. You must verify that the `MONGO_HOST` environment variable is correctly defined; in a standard Docker Compose setup, this should match the service name of your database (e.g., mongodb). If this host address is incorrect, the internal connection string will fail to resolve.
 
-Finally, if you are utilizing a shared MongoDB instance for multiple Lodex deployments, double-check that the MONGO_DATABASE_PREFIX is unique and consistent for each installation. An inconsistent or missing prefix can lead to authentication errors or unexpected data collisions between different environments.
+Finally, if you are utilizing a shared MongoDB instance for multiple Lodex deployments, double-check that the `MONGO_DATABASE_PREFIX` is unique and consistent for each installation. An inconsistent or missing prefix can lead to authentication errors or unexpected data collisions between different environments.
   
 ### **3\. Observation: Pre-calculation Stuck at 50%**
 If a pre-calculation process remains indefinitely stuck at 50%, it is almost certainly due to a callback communication failure.
