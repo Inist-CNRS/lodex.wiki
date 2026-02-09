@@ -1,4 +1,4 @@
-## General Configuration Management
+## General Configuration 
 
 Lodex utilizes the `node-config` package to manage its internal settings. These parameters are determined at boot time and are **immutable at runtime**. If you modify any part of this configuration, a full restart of the Lodex container is mandatory for the changes to take effect.
 
