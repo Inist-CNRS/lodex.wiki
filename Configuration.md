@@ -1,3 +1,39 @@
+## General Configuration Management
+
+Lodex utilizes the `node-config` package to manage its internal settings. These parameters are determined at boot time and are **immutable at runtime**. If you modify any part of this configuration, a full restart of the Lodex container is mandatory for the changes to take effect.
+
+### Configuration Methods
+
+There are two primary ways to override the default configuration when using Docker:
+
+#### 1. Via Environment Variable (`NODE_CONFIG`)
+
+The most convenient method for quick adjustments within `docker-compose.yml` is the `NODE_CONFIG` variable. This allows you to pass a JSON string directly as an environment variable.
+
+YAML
+
+```
+services:
+  lodex:
+    environment:
+      - NODE_CONFIG={"ezs": {"timeout":60000 } }
+```
+
+#### 2. Via Local Configuration File (`local-production.json`)
+
+For more complex or extensive configurations, you can use a dedicated JSON file. By default, Lodex looks for a file named `local-production.json` in its configuration folder. To use this with Docker, you must mount the file as a volume:
+
+YAML
+
+```
+services:
+  lodex:
+    volumes:
+      - ./my-config.json:/app/config/local-production.json
+```
+
+> **Priority:** The `NODE_CONFIG` environment variable usually takes precedence over file-based configurations. Ensure you are not defining the same parameter in both places to avoid confusion.
+
 ## Instance configuration
 
 An instance can be configured from the Lodex interface in the settings menu.
@@ -118,23 +154,3 @@ By default the menu is:
       }
 ]
 ```
-
-## Technical documentation
-
-Technical configuration is handled by [node-config](https://github.com/lorenwest/node-config) and is located
-inside `./config`:
-
-- `default.js`: contains the default configuration which other files may override
-- `development-dist.js`: will be duplicated as `development.js` with `make install` and override the default config with values specific to the development environment.
-- `production-dist.js`: will be duplicated as `production.js` with `make install` and override the default config with values specific to the production environment.
-- `test-dist.js`: will be duplicated as `test.js` with `make install` and override the default config with values specific to the test environment.
-
-The expected configuration contains:
-
-- `port`: Number - The application port
-- `mongo`: Object - How to connect to the mongo server
-- `auth`: Object - Configuration of the authentication mechanims
-  - `cookieSecret`: String - secret used to encrypt the JWT token inside the authentication cookie
-  - `headerSecret`: String - secret used to encrypt the JWT token inside the authentication header
-  - `expiresIn`: Number - expiration delay of the JWT token in milliseconds
-- `buildFrontend`: Boolean - determines wether the API should build the frontend with webpack. Used to disable build on test environment.
