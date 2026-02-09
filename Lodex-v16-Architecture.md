@@ -45,9 +45,32 @@ The precompute catalog is available in the same file as Lodex v15: `src/app/cust
 
 Lodex themes are stored in the same directory as Lodex v15: `src/app/custom/themes`.
 
+### Configuration
+
+Technical configuration is handled by [node-config](https://github.com/lorenwest/node-config) and is located
+inside `./config`:
+
+- `default.js`: contains the default configuration which other files may override
+- `development-dist.js`: will be duplicated as `development.js` with `make install` and override the default config with values specific to the development environment.
+- `production-dist.js`: will be duplicated as `production.js` with `make install` and override the default config with values specific to the production environment.
+- `test-dist.js`: will be duplicated as `test.js` with `make install` and override the default config with values specific to the test environment.
+- `local-production.josn` : will be set to override the configuration to the production environment
+
+The expected configuration contains:
+
+- `port`: Number - The application port
+- `mongo`: Object - How to connect to the mongo server
+- `auth`: Object - Configuration of the authentication mechanims
+  - `cookieSecret`: String - secret used to encrypt the JWT token inside the authentication cookie
+  - `headerSecret`: String - secret used to encrypt the JWT token inside the authentication header
+  - `expiresIn`: Number - expiration delay of the JWT token in milliseconds
+- (...)
+
 ## Custom Configuration
 
 Lodex v16 still supports custom configuration paths from Lodex v15
 - `/app/src/app/custom/exporters/`
 - `/app/src/app/custom/routines/`
 - `/app/src/app/custom/loaders/`
+
+
