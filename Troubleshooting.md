@@ -63,7 +63,7 @@ To allow complex or high-volume tasks to complete, you need to increase the proc
 After updating the variable, restart your Lodex for the changes to take effect.
 
 
-### **\. Frequently Asked Questions**
+### **Frequently Asked Questions**
 
 * **How do I reset the Super Admin password?**  
   Update the ROOT\_PASSWORD variable in your docker-compose.yml and run docker-compose up \-d to recreate the container.  
