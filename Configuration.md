@@ -34,7 +34,8 @@ services:
 
 > **Priority:** The `NODE_CONFIG` environment variable usually takes precedence over file-based configurations. Ensure you are not defining the same parameter in both places to avoid confusion.
 
-## Instance configuration
+
+> **ezmaster:** With ezmaster, the file `local-producation.json` can be edited directly via the ezmaster interface and the configuration icon.
 
 An instance can be configured from the Lodex interface in the settings menu.
 Lodex provides access to a configuration file in JSON format, which mainly allows you to adjust the appearance of Lodex, the menus, the theme colors, and the breadcrumb trail. 
