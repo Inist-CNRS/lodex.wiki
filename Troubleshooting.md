@@ -19,25 +19,7 @@ This page addresses common issues encountered during the deployment and operatio
 
 * **Solution**: Ensure the MongoDB container is healthy by running docker-compose ps. Check if the MONGO\_DATABASE\_PREFIX is consistent if you are using a shared database.
   
-  ### **3\. Debugging via Logs**
-
-If Lodex isn't behaving as expected, the logs are your best friend. Use the following commands to inspect the internal processes:
-
-```Bash
-# View real-time logs for all services
-
-docker-compose logs -f
-
-# View logs for the Lodex application specifically
-
-docker-compose logs -f lodex
-
-# View the last 100 lines of logs
-
-docker-compose logs --tail=100
-```
-
-### **4 Pre-calculation Stuck at 50%**
+### **3 Pre-calculation Stuck at 50%**
 If a pre-calculation process remains indefinitely stuck at 50%, it is almost certainly due to a callback communication failure.
 When Lodex triggers a pre-calculation, it sends a request to an external web service. Once the service finishes processing, it attempts to "call back" to Lodex to deliver the results. If the web service cannot reach your Lodex instance—often because of firewalls, a local network restriction, or an incorrect address—the progress bar will hang at the halfway point, waiting for a response that never arrives.
 To resolve this, you must adjust the PRECOMPUTED_URL environment variable in your docker-compose.yml. This variable must be set to the publicly accessible URL or the specific network address of your Lodex instance that the web service is capable of reaching.
@@ -51,7 +33,7 @@ services:
       - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
 
-### **5\. Error: "The pipe has not received any data"**
+### **4\. Error: "The pipe has not received any data"**
 
 If you encounter the error message `The pipe has not received any data for 12000 milliseconds` in your logs, it indicates that a data processing task has been terminated by a **timeout**.
 
@@ -81,7 +63,7 @@ To allow complex or high-volume tasks to complete, you need to increase the proc
 After updating the variable, restart your Lodex for the changes to take effect.
 
 
-### **6\. Frequently Asked Questions**
+### **\. Frequently Asked Questions**
 
 * **How do I reset the Super Admin password?**  
   Update the ROOT\_PASSWORD variable in your docker-compose.yml and run docker-compose up \-d to recreate the container.  
@@ -90,4 +72,22 @@ After updating the variable, restart your Lodex for the changes to take effect.
 
 
 
+
+### **Debugging via Logs**
+
+If Lodex isn't behaving as expected, the logs are your best friend. Use the following commands to inspect the internal processes:
+
+```Bash
+# View real-time logs for all services
+
+docker-compose logs -f
+
+# View logs for the Lodex application specifically
+
+docker-compose logs -f lodex
+
+# View the last 100 lines of logs
+
+docker-compose logs --tail=100
+```
 
