@@ -28,7 +28,7 @@ docker-compose up -d
 ```bash
 git clone https://github.com/Inist-CNRS/lodex.git
 cd lodex
-make start
+make run-dist
 ```
 
 #### with zip file 
@@ -37,7 +37,7 @@ make start
 wget https://github.com/Inist-CNRS/lodex/archive/refs/tags/v14.0.18-alpha.zip
 unzip v14.0.18-alpha.zip
 cd lodex-14.0.18-alpha
-make start
+make run-dist
 ```
 
 ## Configuration
