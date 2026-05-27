@@ -46,7 +46,29 @@ Once the stack is up, the following containers will be active:
 | `lodex_devserver_1` | **Frontend** (Webpack Dev Server) | `http://localhost:8080` |
 | `lodex_mongo_1`     | **MongoDB Instance**              | `localhost:27017`       |
 
-**Authentication:** Default credentials, as well as ARK generation parameters (`naan` and `subpublisher`), are defined in the `./config.json` file.
+**Authentication:** Default credentials are defined in the `./config/` directory.
+
+## Cleaning the Project
+
+To clean up the project and remove all generated files, dependencies, and Docker resources, you can use the following commands:
+
+### Remove Node.js Dependencies
+```bash
+npm run clear-npm
+```
+This command removes all node_modules directories in the project.
+
+### Remove Docker Resources
+```bash
+npm run clear-docker
+```
+This command stops and removes all containers, volumes, and images defined in the project's docker-compose files. It ensures a clean slate for rebuilding or redeploying the project.
+
+
+
+
+
+
 
 ---
 
