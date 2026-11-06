@@ -2,12 +2,12 @@ This page addresses common issues encountered during the deployment and operatio
 
 ### **1\. Common Docker Issues**
 
-**Error: Cannot connect to the Docker daemon**
+#### Error: Cannot connect to the Docker daemon
 
 * **Cause**: Docker service is not running or your user lacks permissions.  
 * **Solution**: Run sudo systemctl start docker. If permissions are the issue, ensure your user is in the docker group: sudo usermod \-aG docker $USER.
 
-**Error: Port 80/443 already in use**
+#### Error: Port 80/443 already in use
 
 * **Cause**: Another web server (like Nginx or Apache) is already running on the host.  
 
@@ -15,7 +15,7 @@ This page addresses common issues encountered during the deployment and operatio
   
 ### **2\. Database Connectivity**
 
-**Error: MongoNetworkError: failed to connect to server**
+#### Error: MongoNetworkError: failed to connect to server
 
 Lodex fails to connect to the database, start by verifying the operational status of your database container using the command docker-compose ps. This command allows you to confirm that the MongoDB service is listed as "Up" or "Healthy"; if it is restarting or exited, Lodex will be unable to establish a connection.
 
