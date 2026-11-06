@@ -23,7 +23,9 @@ Beyond container health, connection failures often stem from misconfigured netwo
 
 Finally, if you are utilizing a shared MongoDB instance for multiple Lodex deployments, double-check that the `MONGO_DATABASE_PREFIX` is unique and consistent for each installation. An inconsistent or missing prefix can lead to authentication errors or unexpected data collisions between different environments.
   
-### **3\. Observation: Pre-calculation Stuck at 50%**
+### **3\. Pre-calculation**
+
+#### Observation : Pre-calculation Stuck at 50%
 If a pre-calculation process remains indefinitely stuck at 50%, it is almost certainly due to a callback communication failure.
 When Lodex triggers a pre-calculation, it sends a request to an external web service. Once the service finishes processing, it attempts to "call back" to Lodex to deliver the results. If the web service cannot reach your Lodex instance—often because of firewalls, a local network restriction, or an incorrect address—the progress bar will hang at the halfway point, waiting for a response that never arrives.
 To resolve this, you must adjust the PRECOMPUTED_URL environment variable in your docker-compose.yml. This variable must be set to the publicly accessible URL or the specific network address of your Lodex instance that the web service is capable of reaching.
@@ -36,6 +38,12 @@ services:
       # Ensure this URL is reachable by the external web service
       - PRECOMPUTED_URL=https://lodex.your-domain.com
 ```
+
+#### Error: Stopped at step 2
+
+* **Cause**: Lodex was unable to export the pre-calculated data  
+* **Solution**: Check whether the temporary directory allows a temporary file to be created (sufficient disk space, appropriate permissions)
+
 
 ### **4\. Error: "The pipe has not received any data"**
 
